@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+gymnasium
+stable-baselines3
+torch
+scikit-learn
+jupyter
